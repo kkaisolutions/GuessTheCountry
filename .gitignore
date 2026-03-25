@@ -1,0 +1,6 @@
+.DS_Store
+.derivedData/
+.tmpflags/
+.tmpdata/clang-module-cache/
+GuessTheCountry.xcodeproj/xcuserdata/
+GuessTheCountry.xcodeproj/project.xcworkspace/xcuserdata/

@@ -1,0 +1,2588 @@
+{
+  "head" : {
+    "vars" : [ "code", "capitalLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "code" : {
+        "type" : "literal",
+        "value" : "IE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Dublina"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "FI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Helsinki"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Nairobi"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Akra"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Reikjavīka"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "EE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tallina"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "UA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kijiva"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kišiņeva"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Skopje"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Nūka"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "HR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Zagreba"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Baku"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Nikosija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Monako"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "UZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Taškenta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Pnompeņa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "WS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Apija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "FJ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Suva"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Asunsjona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Džordžtauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "JM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kingstona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Gvatemala"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "HT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Portoprensa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Jeruzaleme"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "YE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "YE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Adena"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "JO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ammāna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vjenčana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MV"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Male"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kualalumpura"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Nepjido"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "OM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Maskata"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "QA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Doha"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kolombo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kote"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bangkoka"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ašgabata"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "VN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Hanoja"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bangi"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Lome"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ZW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Harare"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vagadugu"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GQ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sjudada de la Pasa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "XK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Priština"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kajenna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "FO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Touršhavna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AX"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Mariehamna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "FK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Stenli"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Hagātņa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MQ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Fordefransa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Oranjestade"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "VG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Rodtauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Papeete"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CX"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Flaiingfiškova"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Numea"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Marigo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Nikosija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Oslo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "HU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Budapešta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Luksemburga"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "DK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kopenhāgena"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Varšava"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Viļņa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Atēnas"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "UY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Montevideo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "RU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Maskava"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "DE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Berlīne"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Minska"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bratislava"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "RO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bukareste"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sarajeva"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tbilisi"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Valleta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sanmarīno"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Havana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Belmopana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "DZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Alžīra"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Lima"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KP"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Phenjana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ndžamena"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Velingtona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TV"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Funafuti"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Nukualofa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SB"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Honiara"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Portmorsbi"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ngerulmuda"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Jarena"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Madžuro"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Paramaribo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bogota"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "VC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kingstauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kastri"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bastera"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Naso"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "DO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Santodomingo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SV"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sansalvadora"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IQ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bagdāde"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Managua"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LB"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Beirūta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NP"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Katmandu"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Rijāda"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Damaska"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TJ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Dušanbe"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Taibei"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Seula"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kabula"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Daka"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Thimphu"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bandarseribegavana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Dodoma"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Manila"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ZM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Lusaka"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BJ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Portonovo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Gaborone"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Gitega"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kinšasa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Librevila"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bandžula"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Konakri"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Jamusukro"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Jaunde"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Monrovija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tripole"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Antananarivu"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Lilongve"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Nuakšota"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Portluī"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Maputu"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Niameja"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Abudža"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "UG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kampala"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ST"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Santome"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Viktorija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Frītauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Mbabane"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Lobamba"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Gibraltārs"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Daglasa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MP"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Saipan"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "DD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Austrumberlīne"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "RE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sendenī"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kokbērntauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Villemstade"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sentpīterporta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kingstona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kingedvardpointa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "WF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Matāutu"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Adamstauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Djego Garsija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Džeimstauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Džordžtauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Edinburga Septiņās Jūrās"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "YU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Belgrada"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Fakaofo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TF"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Portofransē"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Saipana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Rāmalla"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Austrumjeruzaleme"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Otava"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "JP"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tokija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ES"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Madride"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "US"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vašingtona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Brisele"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Stokholma"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Roma"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Berne"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vīne"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ankara"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Lisabona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "EG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kaira"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MX"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Mehiko"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ET"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Adisabeba"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "FR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Parīze"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GB"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Londona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Pekina"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Brazilja"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LV"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Rīga"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Prāga"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ļubļana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sofija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tirāna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Andora la Velja"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KZ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Astana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ME"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Podgorica"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ME"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Cetiņe"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BB"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bridžtauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ID"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Džakarta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ZA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Pretorija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ZA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Keiptauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ZA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Blumfonteina"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Santjago"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Singapūra"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vaduca"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BH"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Manāma"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Erevāna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "RS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Belgrada"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kanbera"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Buenosairesa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Dili"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ņūdeli"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "VU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vila"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "FM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Palikira"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tarava"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Teinainano"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Ulanbatora"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "VE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Karakasa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "EC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kito"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Lapasa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sukre"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Portofspeina"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sentdžordžesa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sentdžonsa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "HN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tegusigalpa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "DM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Rozo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "JE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sentheljēra"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "IR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Teherāna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sanhosē"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Panama"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Biškeka"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kuveita"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Islāmābāda"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AE"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Abū Dabī"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ML"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bamako"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Luanda"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "TN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Tunisa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Džūba"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Moroni"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CG"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Brazavila"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "DJ"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Džibuti"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "ER"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Asmera"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bisava"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CV"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Praja"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "LS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Maseru"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Rabāta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NA"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vindhuka"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "RW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Kigali"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SN"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Dakara"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SO"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Mogadīšo"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SD"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Hartūma"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PR"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Sanhuana"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "KY"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Džordžtauna"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "VI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Šarlote Amālija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Plimuta"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "MS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Breidsa"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AS"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Pagopago"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "GP"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Bastēra"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "YT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Mamudzu"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "YT"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Dzaoudzi"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Hamiltona"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "AI"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Veli"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CW"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Villemstade"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "BL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Gustavija"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "SX"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Filipsburga"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CK"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Avarua"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NL"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Amsterdama"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "NU"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Alofi"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "PM"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Saint-Pierre"
+      }
+    }, {
+      "code" : {
+        "type" : "literal",
+        "value" : "CC"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "lv",
+        "type" : "literal",
+        "value" : "Vestailenda"
+      }
+    } ]
+  }
+}

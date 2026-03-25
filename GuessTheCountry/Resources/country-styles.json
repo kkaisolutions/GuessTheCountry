@@ -1,0 +1,950 @@
+{
+  "AD": {
+    "color": "#FB8072",
+    "flag": "Flags/ad.png"
+  },
+  "AE": {
+    "color": "#FFED6F",
+    "flag": "Flags/ae.png"
+  },
+  "AF": {
+    "color": "#FCCDE5",
+    "flag": "Flags/af.png"
+  },
+  "AG": {
+    "color": "#BC80BD",
+    "flag": "Flags/ag.png"
+  },
+  "AI": {
+    "color": "#FFED6F",
+    "flag": "Flags/ai.png"
+  },
+  "AL": {
+    "color": "#80B1D3",
+    "flag": "Flags/al.png"
+  },
+  "AM": {
+    "color": "#FB8072",
+    "flag": "Flags/am.png"
+  },
+  "AO": {
+    "color": "#B3DE69",
+    "flag": "Flags/ao.png"
+  },
+  "AQ": {
+    "color": "#BEBADA",
+    "flag": ""
+  },
+  "AR": {
+    "color": "#80B1D3",
+    "flag": "Flags/ar.png"
+  },
+  "AS": {
+    "color": "#CCEBC5",
+    "flag": "Flags/as.png"
+  },
+  "AT": {
+    "color": "#FCCDE5",
+    "flag": "Flags/at.png"
+  },
+  "AU": {
+    "color": "#BEBADA",
+    "flag": "Flags/au.png"
+  },
+  "AW": {
+    "color": "#FFED6F",
+    "flag": "Flags/aw.png"
+  },
+  "AX": {
+    "color": "#CCEBC5",
+    "flag": "Flags/ax.png"
+  },
+  "AZ": {
+    "color": "#FCCDE5",
+    "flag": "Flags/az.png"
+  },
+  "BA": {
+    "color": "#B3DE69",
+    "flag": "Flags/ba.png"
+  },
+  "BB": {
+    "color": "#CCEBC5",
+    "flag": "Flags/bb.png"
+  },
+  "BD": {
+    "color": "#80B1D3",
+    "flag": "Flags/bd.png"
+  },
+  "BE": {
+    "color": "#FCCDE5",
+    "flag": "Flags/be.png"
+  },
+  "BF": {
+    "color": "#80B1D3",
+    "flag": "Flags/bf.png"
+  },
+  "BG": {
+    "color": "#FB8072",
+    "flag": "Flags/bg.png"
+  },
+  "BH": {
+    "color": "#BC80BD",
+    "flag": "Flags/bh.png"
+  },
+  "BI": {
+    "color": "#B3DE69",
+    "flag": "Flags/bi.png"
+  },
+  "BJ": {
+    "color": "#B3DE69",
+    "flag": "Flags/bj.png"
+  },
+  "BL": {
+    "color": "#8DD3C7",
+    "flag": "Flags/bl.png"
+  },
+  "BM": {
+    "color": "#8DD3C7",
+    "flag": "Flags/bm.png"
+  },
+  "BN": {
+    "color": "#80B1D3",
+    "flag": "Flags/bn.png"
+  },
+  "BO": {
+    "color": "#FB8072",
+    "flag": "Flags/bo.png"
+  },
+  "BR": {
+    "color": "#FFFFB3",
+    "flag": "Flags/br.png"
+  },
+  "BS": {
+    "color": "#FDB462",
+    "flag": "Flags/bs.png"
+  },
+  "BT": {
+    "color": "#FFFFB3",
+    "flag": "Flags/bt.png"
+  },
+  "BW": {
+    "color": "#BC80BD",
+    "flag": "Flags/bw.png"
+  },
+  "BY": {
+    "color": "#B3DE69",
+    "flag": "Flags/by.png"
+  },
+  "BZ": {
+    "color": "#FFFFB3",
+    "flag": "Flags/bz.png"
+  },
+  "CA": {
+    "color": "#FFED6F",
+    "flag": "Flags/ca.png"
+  },
+  "CD": {
+    "color": "#BEBADA",
+    "flag": "Flags/cd.png"
+  },
+  "CF": {
+    "color": "#B3DE69",
+    "flag": "Flags/cf.png"
+  },
+  "CG": {
+    "color": "#FB8072",
+    "flag": "Flags/cg.png"
+  },
+  "CH": {
+    "color": "#80B1D3",
+    "flag": "Flags/ch.png"
+  },
+  "CI": {
+    "color": "#FCCDE5",
+    "flag": "Flags/ci.png"
+  },
+  "CK": {
+    "color": "#FDB462",
+    "flag": "Flags/ck.png"
+  },
+  "CL": {
+    "color": "#FFFFB3",
+    "flag": "Flags/cl.png"
+  },
+  "CM": {
+    "color": "#FCCDE5",
+    "flag": "Flags/cm.png"
+  },
+  "CN": {
+    "color": "#8DD3C7",
+    "flag": "Flags/cn.png"
+  },
+  "CO": {
+    "color": "#FB8072",
+    "flag": "Flags/co.png"
+  },
+  "CR": {
+    "color": "#FFED6F",
+    "flag": "Flags/cr.png"
+  },
+  "CU": {
+    "color": "#8DD3C7",
+    "flag": "Flags/cu.png"
+  },
+  "CV": {
+    "color": "#A6CEE3",
+    "flag": "Flags/cv.png"
+  },
+  "CW": {
+    "color": "#FDB462",
+    "flag": "Flags/cw.png"
+  },
+  "CY": {
+    "color": "#BC80BD",
+    "flag": "Flags/cy.png"
+  },
+  "CZ": {
+    "color": "#80B1D3",
+    "flag": "Flags/cz.png"
+  },
+  "DE": {
+    "color": "#B3DE69",
+    "flag": "Flags/de.png"
+  },
+  "DJ": {
+    "color": "#FB8072",
+    "flag": "Flags/dj.png"
+  },
+  "DK": {
+    "color": "#FCCDE5",
+    "flag": "Flags/dk.png"
+  },
+  "DM": {
+    "color": "#CCEBC5",
+    "flag": "Flags/dm.png"
+  },
+  "DO": {
+    "color": "#A6CEE3",
+    "flag": "Flags/do.png"
+  },
+  "DZ": {
+    "color": "#BC80BD",
+    "flag": "Flags/dz.png"
+  },
+  "EC": {
+    "color": "#FFFFB3",
+    "flag": "Flags/ec.png"
+  },
+  "EE": {
+    "color": "#80B1D3",
+    "flag": "Flags/ee.png"
+  },
+  "EG": {
+    "color": "#80B1D3",
+    "flag": "Flags/eg.png"
+  },
+  "EH": {
+    "color": "#FCCDE5",
+    "flag": "Flags/eh.png"
+  },
+  "ER": {
+    "color": "#FCCDE5",
+    "flag": "Flags/er.png"
+  },
+  "ES": {
+    "color": "#A6CEE3",
+    "flag": "Flags/es.png"
+  },
+  "ET": {
+    "color": "#80B1D3",
+    "flag": "Flags/et.png"
+  },
+  "FI": {
+    "color": "#80B1D3",
+    "flag": "Flags/fi.png"
+  },
+  "FJ": {
+    "color": "#8DD3C7",
+    "flag": "Flags/fj.png"
+  },
+  "FK": {
+    "color": "#BEBADA",
+    "flag": "Flags/fk.png"
+  },
+  "FM": {
+    "color": "#BEBADA",
+    "flag": "Flags/fm.png"
+  },
+  "FO": {
+    "color": "#FDB462",
+    "flag": "Flags/fo.png"
+  },
+  "FR": {
+    "color": "#80B1D3",
+    "flag": "Flags/fr.png"
+  },
+  "GA": {
+    "color": "#80B1D3",
+    "flag": "Flags/ga.png"
+  },
+  "GB": {
+    "color": "#CCEBC5",
+    "flag": "Flags/gb.png"
+  },
+  "GD": {
+    "color": "#FFED6F",
+    "flag": "Flags/gd.png"
+  },
+  "GE": {
+    "color": "#B3DE69",
+    "flag": "Flags/ge.png"
+  },
+  "GG": {
+    "color": "#FDB462",
+    "flag": "Flags/gg.png"
+  },
+  "GH": {
+    "color": "#FB8072",
+    "flag": "Flags/gh.png"
+  },
+  "GI": {
+    "color": "#FB8072",
+    "flag": "Flags/gi.png"
+  },
+  "GL": {
+    "color": "#CCEBC5",
+    "flag": "Flags/gl.png"
+  },
+  "GM": {
+    "color": "#B3DE69",
+    "flag": "Flags/gm.png"
+  },
+  "GN": {
+    "color": "#80B1D3",
+    "flag": "Flags/gn.png"
+  },
+  "GQ": {
+    "color": "#FB8072",
+    "flag": "Flags/gq.png"
+  },
+  "GR": {
+    "color": "#FFFFB3",
+    "flag": "Flags/gr.png"
+  },
+  "GS": {
+    "color": "#FDB462",
+    "flag": "Flags/gs.png"
+  },
+  "GT": {
+    "color": "#8DD3C7",
+    "flag": "Flags/gt.png"
+  },
+  "GU": {
+    "color": "#CCEBC5",
+    "flag": "Flags/gu.png"
+  },
+  "GW": {
+    "color": "#FB8072",
+    "flag": "Flags/gw.png"
+  },
+  "GY": {
+    "color": "#FB8072",
+    "flag": "Flags/gy.png"
+  },
+  "HK": {
+    "color": "#FB8072",
+    "flag": "Flags/hk.png"
+  },
+  "HM": {
+    "color": "#A6CEE3",
+    "flag": "Flags/hm.png"
+  },
+  "HN": {
+    "color": "#FB8072",
+    "flag": "Flags/hn.png"
+  },
+  "HR": {
+    "color": "#FFFFB3",
+    "flag": "Flags/hr.png"
+  },
+  "HT": {
+    "color": "#FB8072",
+    "flag": "Flags/ht.png"
+  },
+  "HU": {
+    "color": "#FB8072",
+    "flag": "Flags/hu.png"
+  },
+  "ID": {
+    "color": "#BEBADA",
+    "flag": "Flags/id.png"
+  },
+  "IE": {
+    "color": "#FB8072",
+    "flag": "Flags/ie.png"
+  },
+  "IL": {
+    "color": "#B3DE69",
+    "flag": "Flags/il.png"
+  },
+  "IM": {
+    "color": "#BEBADA",
+    "flag": "Flags/im.png"
+  },
+  "IN": {
+    "color": "#FB8072",
+    "flag": "Flags/in.png"
+  },
+  "IO": {
+    "color": "#FDB462",
+    "flag": "Flags/io.png"
+  },
+  "IQ": {
+    "color": "#FB8072",
+    "flag": "Flags/iq.png"
+  },
+  "IR": {
+    "color": "#FFED6F",
+    "flag": "Flags/ir.png"
+  },
+  "IS": {
+    "color": "#A6CEE3",
+    "flag": "Flags/is.png"
+  },
+  "IT": {
+    "color": "#FB8072",
+    "flag": "Flags/it.png"
+  },
+  "JE": {
+    "color": "#BC80BD",
+    "flag": "Flags/je.png"
+  },
+  "JM": {
+    "color": "#A6CEE3",
+    "flag": "Flags/jm.png"
+  },
+  "JO": {
+    "color": "#BC80BD",
+    "flag": "Flags/jo.png"
+  },
+  "JP": {
+    "color": "#8DD3C7",
+    "flag": "Flags/jp.png"
+  },
+  "KE": {
+    "color": "#FCCDE5",
+    "flag": "Flags/ke.png"
+  },
+  "KG": {
+    "color": "#B3DE69",
+    "flag": "Flags/kg.png"
+  },
+  "KH": {
+    "color": "#B3DE69",
+    "flag": "Flags/kh.png"
+  },
+  "KI": {
+    "color": "#FDB462",
+    "flag": "Flags/ki.png"
+  },
+  "KM": {
+    "color": "#A6CEE3",
+    "flag": "Flags/km.png"
+  },
+  "KN": {
+    "color": "#8DD3C7",
+    "flag": "Flags/kn.png"
+  },
+  "KP": {
+    "color": "#FFFFB3",
+    "flag": "Flags/kp.png"
+  },
+  "KR": {
+    "color": "#80B1D3",
+    "flag": "Flags/kr.png"
+  },
+  "KW": {
+    "color": "#FFED6F",
+    "flag": "Flags/kw.png"
+  },
+  "KY": {
+    "color": "#A6CEE3",
+    "flag": "Flags/ky.png"
+  },
+  "KZ": {
+    "color": "#FFFFB3",
+    "flag": "Flags/kz.png"
+  },
+  "LA": {
+    "color": "#FB8072",
+    "flag": "Flags/la.png"
+  },
+  "LB": {
+    "color": "#BC80BD",
+    "flag": "Flags/lb.png"
+  },
+  "LC": {
+    "color": "#FDB462",
+    "flag": "Flags/lc.png"
+  },
+  "LI": {
+    "color": "#FB8072",
+    "flag": "Flags/li.png"
+  },
+  "LK": {
+    "color": "#BEBADA",
+    "flag": "Flags/lk.png"
+  },
+  "LR": {
+    "color": "#FB8072",
+    "flag": "Flags/lr.png"
+  },
+  "LS": {
+    "color": "#FDB462",
+    "flag": "Flags/ls.png"
+  },
+  "LT": {
+    "color": "#80B1D3",
+    "flag": "Flags/lt.png"
+  },
+  "LU": {
+    "color": "#80B1D3",
+    "flag": "Flags/lu.png"
+  },
+  "LV": {
+    "color": "#FCCDE5",
+    "flag": "Flags/lv.png"
+  },
+  "LY": {
+    "color": "#FB8072",
+    "flag": "Flags/ly.png"
+  },
+  "MA": {
+    "color": "#FFED6F",
+    "flag": "Flags/ma.png"
+  },
+  "MC": {
+    "color": "#A6CEE3",
+    "flag": "Flags/mc.png"
+  },
+  "MD": {
+    "color": "#FB8072",
+    "flag": "Flags/md.png"
+  },
+  "ME": {
+    "color": "#FB8072",
+    "flag": "Flags/me.png"
+  },
+  "MF": {
+    "color": "#8DD3C7",
+    "flag": "Flags/mf.png"
+  },
+  "MG": {
+    "color": "#A6CEE3",
+    "flag": "Flags/mg.png"
+  },
+  "MH": {
+    "color": "#A6CEE3",
+    "flag": "Flags/mh.png"
+  },
+  "MK": {
+    "color": "#B3DE69",
+    "flag": "Flags/mk.png"
+  },
+  "ML": {
+    "color": "#FFED6F",
+    "flag": "Flags/ml.png"
+  },
+  "MM": {
+    "color": "#FFFFB3",
+    "flag": "Flags/mm.png"
+  },
+  "MN": {
+    "color": "#FFFFB3",
+    "flag": "Flags/mn.png"
+  },
+  "MO": {
+    "color": "#FB8072",
+    "flag": "Flags/mo.png"
+  },
+  "MP": {
+    "color": "#BC80BD",
+    "flag": "Flags/mp.png"
+  },
+  "MR": {
+    "color": "#FB8072",
+    "flag": "Flags/mr.png"
+  },
+  "MS": {
+    "color": "#CCEBC5",
+    "flag": "Flags/ms.png"
+  },
+  "MT": {
+    "color": "#BEBADA",
+    "flag": "Flags/mt.png"
+  },
+  "MU": {
+    "color": "#BC80BD",
+    "flag": "Flags/mu.png"
+  },
+  "MV": {
+    "color": "#BC80BD",
+    "flag": "Flags/mv.png"
+  },
+  "MW": {
+    "color": "#B3DE69",
+    "flag": "Flags/mw.png"
+  },
+  "MX": {
+    "color": "#FB8072",
+    "flag": "Flags/mx.png"
+  },
+  "MY": {
+    "color": "#FDB462",
+    "flag": "Flags/my.png"
+  },
+  "MZ": {
+    "color": "#80B1D3",
+    "flag": "Flags/mz.png"
+  },
+  "NA": {
+    "color": "#80B1D3",
+    "flag": "Flags/na.png"
+  },
+  "NC": {
+    "color": "#A6CEE3",
+    "flag": "Flags/nc.png"
+  },
+  "NE": {
+    "color": "#FCCDE5",
+    "flag": "Flags/ne.png"
+  },
+  "NF": {
+    "color": "#BC80BD",
+    "flag": "Flags/nf.png"
+  },
+  "NG": {
+    "color": "#FB8072",
+    "flag": "Flags/ng.png"
+  },
+  "NI": {
+    "color": "#80B1D3",
+    "flag": "Flags/ni.png"
+  },
+  "NL": {
+    "color": "#80B1D3",
+    "flag": "Flags/nl.png"
+  },
+  "NO": {
+    "color": "#80B1D3",
+    "flag": "Flags/no.png"
+  },
+  "NP": {
+    "color": "#FFFFB3",
+    "flag": "Flags/np.png"
+  },
+  "NR": {
+    "color": "#FFED6F",
+    "flag": "Flags/nr.png"
+  },
+  "NU": {
+    "color": "#BEBADA",
+    "flag": "Flags/nu.png"
+  },
+  "NZ": {
+    "color": "#BEBADA",
+    "flag": "Flags/nz.png"
+  },
+  "OM": {
+    "color": "#FB8072",
+    "flag": "Flags/om.png"
+  },
+  "PA": {
+    "color": "#80B1D3",
+    "flag": "Flags/pa.png"
+  },
+  "PE": {
+    "color": "#80B1D3",
+    "flag": "Flags/pe.png"
+  },
+  "PF": {
+    "color": "#8DD3C7",
+    "flag": "Flags/pf.png"
+  },
+  "PG": {
+    "color": "#FDB462",
+    "flag": "Flags/pg.png"
+  },
+  "PH": {
+    "color": "#CCEBC5",
+    "flag": "Flags/ph.png"
+  },
+  "PK": {
+    "color": "#BC80BD",
+    "flag": "Flags/pk.png"
+  },
+  "PL": {
+    "color": "#FCCDE5",
+    "flag": "Flags/pl.png"
+  },
+  "PM": {
+    "color": "#CCEBC5",
+    "flag": "Flags/pm.png"
+  },
+  "PN": {
+    "color": "#BEBADA",
+    "flag": "Flags/pn.png"
+  },
+  "PR": {
+    "color": "#BEBADA",
+    "flag": "Flags/pr.png"
+  },
+  "PS": {
+    "color": "#FFFFB3",
+    "flag": "Flags/ps.png"
+  },
+  "PT": {
+    "color": "#FB8072",
+    "flag": "Flags/pt.png"
+  },
+  "PW": {
+    "color": "#8DD3C7",
+    "flag": "Flags/pw.png"
+  },
+  "PY": {
+    "color": "#B3DE69",
+    "flag": "Flags/py.png"
+  },
+  "QA": {
+    "color": "#FB8072",
+    "flag": "Flags/qa.png"
+  },
+  "RO": {
+    "color": "#FFFFB3",
+    "flag": "Flags/ro.png"
+  },
+  "RS": {
+    "color": "#80B1D3",
+    "flag": "Flags/rs.png"
+  },
+  "RU": {
+    "color": "#FB8072",
+    "flag": "Flags/ru.png"
+  },
+  "RW": {
+    "color": "#FFFFB3",
+    "flag": "Flags/rw.png"
+  },
+  "SA": {
+    "color": "#CCEBC5",
+    "flag": "Flags/sa.png"
+  },
+  "SB": {
+    "color": "#CCEBC5",
+    "flag": "Flags/sb.png"
+  },
+  "SC": {
+    "color": "#A6CEE3",
+    "flag": "Flags/sc.png"
+  },
+  "SD": {
+    "color": "#FFED6F",
+    "flag": "Flags/sd.png"
+  },
+  "SE": {
+    "color": "#FFED6F",
+    "flag": "Flags/se.png"
+  },
+  "SG": {
+    "color": "#A6CEE3",
+    "flag": "Flags/sg.png"
+  },
+  "SH": {
+    "color": "#8DD3C7",
+    "flag": "Flags/sh.png"
+  },
+  "SI": {
+    "color": "#80B1D3",
+    "flag": "Flags/si.png"
+  },
+  "SK": {
+    "color": "#B3DE69",
+    "flag": "Flags/sk.png"
+  },
+  "SL": {
+    "color": "#FFFFB3",
+    "flag": "Flags/sl.png"
+  },
+  "SM": {
+    "color": "#A6CEE3",
+    "flag": "Flags/sm.png"
+  },
+  "SN": {
+    "color": "#FCCDE5",
+    "flag": "Flags/sn.png"
+  },
+  "SO": {
+    "color": "#FB8072",
+    "flag": "Flags/so.png"
+  },
+  "SR": {
+    "color": "#80B1D3",
+    "flag": "Flags/sr.png"
+  },
+  "SS": {
+    "color": "#FB8072",
+    "flag": "Flags/ss.png"
+  },
+  "ST": {
+    "color": "#8DD3C7",
+    "flag": "Flags/st.png"
+  },
+  "SV": {
+    "color": "#FFFFB3",
+    "flag": "Flags/sv.png"
+  },
+  "SX": {
+    "color": "#FB8072",
+    "flag": "Flags/sx.png"
+  },
+  "SY": {
+    "color": "#FFFFB3",
+    "flag": "Flags/sy.png"
+  },
+  "SZ": {
+    "color": "#FCCDE5",
+    "flag": "Flags/sz.png"
+  },
+  "TC": {
+    "color": "#BEBADA",
+    "flag": "Flags/tc.png"
+  },
+  "TD": {
+    "color": "#80B1D3",
+    "flag": "Flags/td.png"
+  },
+  "TF": {
+    "color": "#8DD3C7",
+    "flag": "Flags/tf.png"
+  },
+  "TG": {
+    "color": "#FCCDE5",
+    "flag": "Flags/tg.png"
+  },
+  "TH": {
+    "color": "#80B1D3",
+    "flag": "Flags/th.png"
+  },
+  "TJ": {
+    "color": "#BC80BD",
+    "flag": "Flags/tj.png"
+  },
+  "TL": {
+    "color": "#FDB462",
+    "flag": "Flags/tl.png"
+  },
+  "TM": {
+    "color": "#80B1D3",
+    "flag": "Flags/tm.png"
+  },
+  "TN": {
+    "color": "#FFFFB3",
+    "flag": "Flags/tn.png"
+  },
+  "TO": {
+    "color": "#8DD3C7",
+    "flag": "Flags/to.png"
+  },
+  "TR": {
+    "color": "#80B1D3",
+    "flag": "Flags/tr.png"
+  },
+  "TT": {
+    "color": "#CCEBC5",
+    "flag": "Flags/tt.png"
+  },
+  "TV": {
+    "color": "#BEBADA",
+    "flag": "Flags/tv.png"
+  },
+  "TZ": {
+    "color": "#FDB462",
+    "flag": "Flags/tz.png"
+  },
+  "UA": {
+    "color": "#80B1D3",
+    "flag": "Flags/ua.png"
+  },
+  "UG": {
+    "color": "#B3DE69",
+    "flag": "Flags/ug.png"
+  },
+  "UM": {
+    "color": "#CCEBC5",
+    "flag": "Flags/um.png"
+  },
+  "US": {
+    "color": "#80B1D3",
+    "flag": "Flags/us.png"
+  },
+  "UY": {
+    "color": "#FB8072",
+    "flag": "Flags/uy.png"
+  },
+  "UZ": {
+    "color": "#FB8072",
+    "flag": "Flags/uz.png"
+  },
+  "VC": {
+    "color": "#FDB462",
+    "flag": "Flags/vc.png"
+  },
+  "VE": {
+    "color": "#80B1D3",
+    "flag": "Flags/ve.png"
+  },
+  "VG": {
+    "color": "#8DD3C7",
+    "flag": "Flags/vg.png"
+  },
+  "VI": {
+    "color": "#BC80BD",
+    "flag": "Flags/vi.png"
+  },
+  "VN": {
+    "color": "#FFFFB3",
+    "flag": "Flags/vn.png"
+  },
+  "VU": {
+    "color": "#CCEBC5",
+    "flag": "Flags/vu.png"
+  },
+  "WF": {
+    "color": "#BEBADA",
+    "flag": "Flags/wf.png"
+  },
+  "WS": {
+    "color": "#BEBADA",
+    "flag": "Flags/ws.png"
+  },
+  "XK": {
+    "color": "#80B1D3",
+    "flag": "Flags/xk.png"
+  },
+  "YE": {
+    "color": "#FFED6F",
+    "flag": "Flags/ye.png"
+  },
+  "ZA": {
+    "color": "#FFED6F",
+    "flag": "Flags/za.png"
+  },
+  "ZM": {
+    "color": "#FFFFB3",
+    "flag": "Flags/zm.png"
+  },
+  "ZW": {
+    "color": "#FB8072",
+    "flag": "Flags/zw.png"
+  }
+}

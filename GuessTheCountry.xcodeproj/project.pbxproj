@@ -1,0 +1,397 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000010000000000000001 /* GuessTheCountryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001010000000000000001 /* GuessTheCountryApp.swift */; };
+		B10000020000000000000001 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001020000000000000001 /* AppTheme.swift */; };
+		B10000030000000000000001 /* CountryFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001030000000000000001 /* CountryFeature.swift */; };
+		B10000040000000000000001 /* MapViewportState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001040000000000000001 /* MapViewportState.swift */; };
+		B10000050000000000000001 /* CountryMapStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001050000000000000001 /* CountryMapStore.swift */; };
+		B10000060000000000000001 /* CountryInfoCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001060000000000000001 /* CountryInfoCard.swift */; };
+		B10000070000000000000001 /* CountryMapCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001070000000000000001 /* CountryMapCanvas.swift */; };
+		B10000080000000000000001 /* ExploreMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001080000000000000001 /* ExploreMapView.swift */; };
+		B10000090000000000000001 /* countries.min.json in Resources */ = {isa = PBXBuildFile; fileRef = B10001090000000000000001 /* countries.min.json */; };
+		B100000C0000000000000001 /* country-styles.json in Resources */ = {isa = PBXBuildFile; fileRef = B100010C0000000000000001 /* country-styles.json */; };
+		B100000D0000000000000001 /* Flags in Resources */ = {isa = PBXBuildFile; fileRef = B100010D0000000000000001 /* Flags */; };
+		B100000E0000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B100010E0000000000000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B10001010000000000000001 /* GuessTheCountryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessTheCountryApp.swift; sourceTree = "<group>"; };
+		B10001020000000000000001 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		B10001030000000000000001 /* CountryFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryFeature.swift; sourceTree = "<group>"; };
+		B10001040000000000000001 /* MapViewportState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewportState.swift; sourceTree = "<group>"; };
+		B10001050000000000000001 /* CountryMapStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryMapStore.swift; sourceTree = "<group>"; };
+		B10001060000000000000001 /* CountryInfoCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryInfoCard.swift; sourceTree = "<group>"; };
+		B10001070000000000000001 /* CountryMapCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryMapCanvas.swift; sourceTree = "<group>"; };
+		B10001080000000000000001 /* ExploreMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreMapView.swift; sourceTree = "<group>"; };
+		B10001090000000000000001 /* countries.min.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = countries.min.json; sourceTree = "<group>"; };
+		B100010C0000000000000001 /* country-styles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "country-styles.json"; sourceTree = "<group>"; };
+		B100010D0000000000000001 /* Flags */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Flags; sourceTree = "<group>"; };
+		B100010E0000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10005010000000000000001 /* GuessTheCountry.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GuessTheCountry.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B10006010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B10007010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				B10007020000000000000001 /* GuessTheCountry */,
+				B10007040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B10007020000000000000001 /* GuessTheCountry */ = {
+			isa = PBXGroup;
+			children = (
+				B10007050000000000000001 /* App */,
+				B10007060000000000000001 /* Models */,
+				B10007070000000000000001 /* Services */,
+				B10007080000000000000001 /* Views */,
+				B100010E0000000000000001 /* Assets.xcassets */,
+				B10007090000000000000001 /* Resources */,
+			);
+			path = GuessTheCountry;
+			sourceTree = "<group>";
+		};
+		B10007040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10005010000000000000001 /* GuessTheCountry.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B10007050000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10001010000000000000001 /* GuessTheCountryApp.swift */,
+				B10001020000000000000001 /* AppTheme.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B10007060000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10001030000000000000001 /* CountryFeature.swift */,
+				B10001040000000000000001 /* MapViewportState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B10007070000000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10001050000000000000001 /* CountryMapStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B10007080000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10001060000000000000001 /* CountryInfoCard.swift */,
+				B10001070000000000000001 /* CountryMapCanvas.swift */,
+				B10001080000000000000001 /* ExploreMapView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B10007090000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10001090000000000000001 /* countries.min.json */,
+				B100010C0000000000000001 /* country-styles.json */,
+				B100010D0000000000000001 /* Flags */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B10004010000000000000001 /* GuessTheCountry */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10008010000000000000001 /* Build configuration list for PBXNativeTarget "GuessTheCountry" */;
+			buildPhases = (
+				B10009010000000000000001 /* Sources */,
+				B10006010000000000000001 /* Frameworks */,
+				B1000A010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuessTheCountry;
+			productName = GuessTheCountry;
+			productReference = B10005010000000000000001 /* GuessTheCountry.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B10003000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					B10004010000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = B10008000000000000000001 /* Build configuration list for PBXProject "GuessTheCountry" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = lv;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				lv,
+				en,
+				Base,
+			);
+			mainGroup = B10007010000000000000001;
+			productRefGroup = B10007040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B10004010000000000000001 /* GuessTheCountry */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B1000A010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B100000E0000000000000001 /* Assets.xcassets in Resources */,
+				B10000090000000000000001 /* countries.min.json in Resources */,
+				B100000C0000000000000001 /* country-styles.json in Resources */,
+				B100000D0000000000000001 /* Flags in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B10009010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000010000000000000001 /* GuessTheCountryApp.swift in Sources */,
+				B10000020000000000000001 /* AppTheme.swift in Sources */,
+				B10000030000000000000001 /* CountryFeature.swift in Sources */,
+				B10000040000000000000001 /* MapViewportState.swift in Sources */,
+				B10000050000000000000001 /* CountryMapStore.swift in Sources */,
+				B10000060000000000000001 /* CountryInfoCard.swift in Sources */,
+				B10000070000000000000001 /* CountryMapCanvas.swift in Sources */,
+				B10000080000000000000001 /* ExploreMapView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B1000C010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B1000C020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B1000C030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UKFN7XX524;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Guess The Country";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codex.GuessTheCountry;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B1000C040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UKFN7XX524;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Guess The Country";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codex.GuessTheCountry;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B10008000000000000000001 /* Build configuration list for PBXProject "GuessTheCountry" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1000C010000000000000001 /* Debug */,
+				B1000C020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10008010000000000000001 /* Build configuration list for PBXNativeTarget "GuessTheCountry" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1000C030000000000000001 /* Debug */,
+				B1000C040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B10003000000000000000001 /* Project object */;
+}
